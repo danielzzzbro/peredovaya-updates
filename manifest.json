@@ -1,4 +1,4 @@
-{"build": 58, "name": "1.20.19", "min_base": 18,
- "win": {"file": "p_58_w.pck", "sha": "5edcb66b75ff4c70d383740399cf77de858904634196dfa3e070a673bfd037d4"},
- "and": {"file": "p_58_a.pck", "sha": "5edcb66b75ff4c70d383740399cf77de858904634196dfa3e070a673bfd037d4"},
- "x": {"file": "d_58.bin", "sha": "b29cbfc38a226134600b4a9059e2d3e79b280348b7c843b269100f35ea0191f6"}}
+{"build": 59, "name": "1.21.0", "min_base": 18,
+ "win": {"file": "p_59_w.pck", "sha": "ab47c420056841ba6b819132cec0e8af45350b8f0dbfcb261de6ca4967ae01b9"},
+ "and": {"file": "p_59_a.pck", "sha": "ab47c420056841ba6b819132cec0e8af45350b8f0dbfcb261de6ca4967ae01b9"},
+ "x": {"file": "d_59.bin", "sha": "8e2db41b096177bd8ee659a983f728c6fb512479a9c0ad2b0491dcaee94d79bc"}}
