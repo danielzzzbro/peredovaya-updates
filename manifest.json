@@ -1,5 +1,5 @@
-{"build": 112, "name": "1.63.1", "min_base": 18,
+{"build": 113, "name": "1.64.0", "min_base": 18,
  "lobby": "https://agent-6b1f028d9e5ed9ecd67efd8a--peredovaya-lobby.netlify.app",
- "win": {"file": "p_112_w.pck", "sha": "d4150e5de950044ef3bf31a9e8f531c08ddf6d0075f9939b5bdccb41c3951ae9"},
- "and": {"file": "p_112_a.pck", "sha": "d4150e5de950044ef3bf31a9e8f531c08ddf6d0075f9939b5bdccb41c3951ae9"},
- "x": {"file": "d_112.bin", "sha": "addcebdb65dc0ee7a2f9efb054fcd744b60bc61bbf895579df255f00f1fb458e"}}
+ "win": {"file": "p_113_w.pck", "sha": "a7ad0c7a291079fd0464a67f2b7566c7c7962367994dc04e079b836728d63c54"},
+ "and": {"file": "p_113_a.pck", "sha": "a7ad0c7a291079fd0464a67f2b7566c7c7962367994dc04e079b836728d63c54"},
+ "x": {"file": "d_113.bin", "sha": "36d55a4b7758fc106ef21b4424aceba735019c5812b816a42ad129936114420e"}}
